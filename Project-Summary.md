@@ -1,0 +1,1 @@
+This project is attempting to make a generic AI controlled ship that allows users to easily control ships remotely. The code is being designed in a module reusable way that allows specific implementations of the drone.
