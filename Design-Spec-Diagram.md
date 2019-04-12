@@ -1,1 +1,0 @@
-![Spec Diagram](https://github.com/jacob7395/DroneControl/blob/master/Design/SpecDiagram.svg)
