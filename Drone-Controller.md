@@ -1,0 +1,1 @@
+This object provides the high level control and coordination for the ship.
