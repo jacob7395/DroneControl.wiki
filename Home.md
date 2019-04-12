@@ -4,7 +4,16 @@ A script to autonomously manage and control in-game ships. It allows you to inte
 
 ## General features
 
-Still comeing...
+* Chat interface
+* Commands for individual drones
+* General commands where drones will cordite who is best to service
+
+## Commands
+
+Each command will be detailed in its own section.
+
+* GoTo - Command a drone to go to a specific coordinate.
+* Rendezvous - Command the drone to your current location.
 
 ## What this project is to me
 
