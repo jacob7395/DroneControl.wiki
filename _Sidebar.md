@@ -4,4 +4,5 @@
   * [Systems](https://github.com/jacob7395/DroneControl/wiki/Systems)
   * [Thrusters](https://github.com/jacob7395/DroneControl/wiki/Thrusters)
   * [Gyro](https://github.com/jacob7395/DroneControl/wiki/Gyro)
+  * [Camera](https://github.com/jacob7395/DroneControl/wiki/Camera)
 * [Naming Convention](https://github.com/jacob7395/DroneControl/wiki/Naming-Convention)
