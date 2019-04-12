@@ -21,7 +21,7 @@ I enjoy solving problems and programming provides me with pliantly of complex pr
 
 ## Contribution
 
-As mentioned about drones in SE really can do amazing things, if you have an idea and want to use this system raise an issue and we can talk about it. A key thing for this system is to be backwards compatible. With this in mind if a contribution will drastically change how ships operate a new project may be better.
+If you have an idea and want to use this system raise an issue and we can talk about it. A key thing for this system is to be backwards compatible. With this in mind if a contribution will drastically change how ships operate a new project may be better.
 
 ## Who am I
 
