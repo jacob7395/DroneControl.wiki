@@ -17,7 +17,7 @@ Each command will be detailed in its own section.
 
 ## What this project is to me
 
-At the point of righting this the project is not vary mature, I have a goal to develop a AI that can navigate to a given point with an intuitive UI. SE provides an amazing sandbox environment with all the tools needed to develop complex and interesting behaviours.
+I enjoy solving problems and programming provides me with pliantly of complex problems. I just want something that keeps me engaged and allows me to learn more about c#. Right now thats what this project dose.
 
 ## Contribution
 
@@ -25,4 +25,4 @@ As mentioned about drones in SE really can do amazing things, if you have an ide
 
 ## Who am I
 
-I am a software engineer that plays too many games. This project is a way for me to develop my software skills in an interesting environment. That being said I am employed full time and this is a passions project. Passions can fade I will try my best to keep this project going especially if it get's but that's not a promise. If you want to take this over feel free to contact/clone/copy this repo but some credit will be nice.
+I am a software engineer that plays too many games. This project is a way for me to develop my software skills in an interesting environment. That being said I am employed full time and this is a passions project. Passions can fade I will try my best to get this project to a functioning state.
