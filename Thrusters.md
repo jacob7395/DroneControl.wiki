@@ -1,0 +1,1 @@
+This module handles control of the thruster. This includes calculating stopping distance and setting the thruster output to reach the desired velocity.
