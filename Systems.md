@@ -1,0 +1,1 @@
+The ships systems is a shared object that contains the data required to coordinate the ships actions.
