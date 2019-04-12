@@ -1,1 +1,1 @@
-This object provides the high level control and coordination for the ship.
+This object provides the high level control and coordination for the ship. It is instantiated by the main, then in turn instantiate the ships components. The controller will interpret the current task and decide what speed and angle the gyros should be set to.
